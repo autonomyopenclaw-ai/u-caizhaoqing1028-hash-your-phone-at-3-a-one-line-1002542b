@@ -9,7 +9,7 @@ def main():
     os.makedirs(output_dir, exist_ok=True)
 
     # The one-liner: a phone at 3% battery
-    line = "3% battery: I've seen brighter futures in a blackout."
+    line = "3% battery: I had a bright future once. Then you opened TikTok."
 
     output_path = os.path.join(output_dir, 'entry.txt')
     with open(output_path, 'w', encoding='utf-8') as f:
